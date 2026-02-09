@@ -1,0 +1,7 @@
+C:\Users\Görkem\source\repos\ProjePart2(4.5. Sorular)\ProjePart2(4.5. Sorular)\bin\Debug\ProjePart2_4._5.Sorular_.exe.config
+C:\Users\Görkem\source\repos\ProjePart2(4.5. Sorular)\ProjePart2(4.5. Sorular)\bin\Debug\ProjePart2_4._5.Sorular_.exe
+C:\Users\Görkem\source\repos\ProjePart2(4.5. Sorular)\ProjePart2(4.5. Sorular)\bin\Debug\ProjePart2_4._5.Sorular_.pdb
+C:\Users\Görkem\source\repos\ProjePart2(4.5. Sorular)\ProjePart2(4.5. Sorular)\obj\Debug\ProjePart2(4.5. Sorular).csproj.AssemblyReference.cache
+C:\Users\Görkem\source\repos\ProjePart2(4.5. Sorular)\ProjePart2(4.5. Sorular)\obj\Debug\ProjePart2(4.5. Sorular).csproj.CoreCompileInputs.cache
+C:\Users\Görkem\source\repos\ProjePart2(4.5. Sorular)\ProjePart2(4.5. Sorular)\obj\Debug\ProjePart2_4._5.Sorular_.exe
+C:\Users\Görkem\source\repos\ProjePart2(4.5. Sorular)\ProjePart2(4.5. Sorular)\obj\Debug\ProjePart2_4._5.Sorular_.pdb

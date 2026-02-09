@@ -1,0 +1,14 @@
+C:\Users\Görkem\source\repos\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\bin\Debug\ProjePart1_1._2._3.Sorular_.exe.config
+C:\Users\Görkem\source\repos\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\bin\Debug\ProjePart1_1._2._3.Sorular_.exe
+C:\Users\Görkem\source\repos\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\bin\Debug\ProjePart1_1._2._3.Sorular_.pdb
+C:\Users\Görkem\source\repos\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\obj\Debug\ProjePart1(1.2.3. Sorular).csproj.AssemblyReference.cache
+C:\Users\Görkem\source\repos\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\obj\Debug\ProjePart1(1.2.3. Sorular).csproj.CoreCompileInputs.cache
+C:\Users\Görkem\source\repos\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\obj\Debug\ProjePart1_1._2._3.Sorular_.exe
+C:\Users\Görkem\source\repos\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\obj\Debug\ProjePart1_1._2._3.Sorular_.pdb
+C:\Users\Görkem\OneDrive\Masaüstü\05220000315_GörkemEgeAkıncı\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\bin\Debug\ProjePart1_1._2._3.Sorular_.exe.config
+C:\Users\Görkem\OneDrive\Masaüstü\05220000315_GörkemEgeAkıncı\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\bin\Debug\ProjePart1_1._2._3.Sorular_.exe
+C:\Users\Görkem\OneDrive\Masaüstü\05220000315_GörkemEgeAkıncı\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\bin\Debug\ProjePart1_1._2._3.Sorular_.pdb
+C:\Users\Görkem\OneDrive\Masaüstü\05220000315_GörkemEgeAkıncı\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\obj\Debug\ProjePart1(1.2.3. Sorular).csproj.AssemblyReference.cache
+C:\Users\Görkem\OneDrive\Masaüstü\05220000315_GörkemEgeAkıncı\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\obj\Debug\ProjePart1(1.2.3. Sorular).csproj.CoreCompileInputs.cache
+C:\Users\Görkem\OneDrive\Masaüstü\05220000315_GörkemEgeAkıncı\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\obj\Debug\ProjePart1_1._2._3.Sorular_.exe
+C:\Users\Görkem\OneDrive\Masaüstü\05220000315_GörkemEgeAkıncı\ProjePart1(1.2.3. Sorular)\ProjePart1(1.2.3. Sorular)\obj\Debug\ProjePart1_1._2._3.Sorular_.pdb
